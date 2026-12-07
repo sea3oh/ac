@@ -1,0 +1,52 @@
+[
+    {
+        "file":  "tractor-mtz-snowplow.jpg",
+        "subject":  "Трактор МТЗ «Беларус» с щёткой и отвалом",
+        "alt":  "Трактор МТЗ «Беларус» с фронтальной щёткой и боковым отвалом на заснеженной городской улице",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Bolotnaya_Street,_Belarus_tractor_snowplow,_Feb_2026_01.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "tractor-mtz-snowplow-front.jpg",
+        "subject":  "Трактор МТЗ «Беларус» с навесным оборудованием",
+        "alt":  "Трактор МТЗ «Беларус» с фронтальной щёткой и отвалом у городского здания",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Bolotnaya_Street,_Belarus_tractor_snowplow,_Feb_2026_02.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "tractor-mtz-snow-brush.jpg",
+        "subject":  "Трактор МТЗ «Беларус» с фронтальной щёткой",
+        "alt":  "Трактор МТЗ «Беларус» с зелёной фронтальной щёткой убирает снег на городской улице",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Zatsepsky_Val,_Belarus_tractor,_Feb_2026_01.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "tractor-mtz-salt-spreader.jpg",
+        "subject":  "Трактор МТЗ «Беларус» с пескоразбрасывающим прицепом",
+        "alt":  "Трактор МТЗ «Беларус» буксирует оранжевый пескоразбрасывающий прицеп по зимней улице",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Belarus_tractor_with_salt-spreader_trailer,_Feb_2026_01.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "tractor-belarus-82-1.jpg",
+        "subject":  "Трактор «Беларус-82.1»",
+        "alt":  "Голубой трактор «Беларус-82.1» стоит у деревянного сарая в летний день",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:Belarus-Rakaw-Belarus_82.1-1.jpg",
+        "author":  "Eugene Zelenko",
+        "license":  "CC BY-SA 4.0",
+        "illustrative":  true
+    }
+]
